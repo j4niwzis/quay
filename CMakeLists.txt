@@ -22,7 +22,7 @@ set(SPLICE_CONSTEXPR_STEPS 100000000 CACHE STRING
   "clang's -fconstexpr-steps for splice, as quay and its family set it")
 cme_declare_port(NAME splice PROVIDES splice
   GITHUB_REPOSITORY j4niwzis/splice
-  GIT_TAG 6a070665884b39cac2b209d7c14dd91b34d994c6
+  GIT_TAG 477464d7aa200fec2aebce5daed40a6dbcbb07b1
   LICENSE GPL-3.0-only
   TARGETS splice)
 cme_options(splice "SPLICE_TESTS OFF")
@@ -31,7 +31,7 @@ cme_find_package(splice REQUIRED)
 # knot: simplex-chat's JSON read straight into quay.chat's types, and written from them.
 cme_declare_port(NAME knot PROVIDES knot
   GITHUB_REPOSITORY j4niwzis/knot
-  GIT_TAG 6a5660a0b26a28e1a1e63df863bc0916e73faeeb
+  GIT_TAG b40e838e9b39a1c49740f0bf49d0c942e27bf78f
   LICENSE AGPL-3.0-only
   TARGETS knot)
 cme_find_package(knot REQUIRED)
